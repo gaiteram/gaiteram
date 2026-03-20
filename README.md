@@ -62,15 +62,15 @@ not an afterthought.
 
 ### What I Build
 
-- **Enterprise platforms** — HRIS, expense management, helpdesk,
+- **Enterprise platforms** - HRIS, expense management, helpdesk,
   project tracking, real-time dashboards
-- **E-commerce** — multi-role stores, Stripe payments,
+- **E-commerce** - multi-role stores, Stripe payments,
   order management, admin panels
-- **Booking systems** — availability calendars, payment integration,
+- **Booking systems** - availability calendars, payment integration,
   admin revenue analytics
-- **Marketplaces** — multi-vendor flows, search,
+- **Marketplaces** - multi-vendor flows, search,
   order management, location filtering
-- **SaaS MVPs** — full product from Figma to deployed,
+- **SaaS MVPs** - full product from Figma to deployed,
   phased delivery, clean handoff
 
 ---
@@ -98,9 +98,3 @@ AI-layer and data-driven backend work.
 Interactive portfolio with two fully functional demos:
 enterprise internal tooling platform and e-commerce store.
 Both are live and testable, not screenshots.
-
----
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=gaiteram&show_icons=true&theme=default&hide_border=true&count_private=true" />
-</p>
