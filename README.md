@@ -9,7 +9,7 @@
 
 Full stack developer based in Cebu, Philippines.
 7+ years building web platforms for local and
-international clients under **Nexus Devs**.
+international clients.
 
 I dont just ship features. I design the system first -
 schema, roles, query patterns, and failure modes -
