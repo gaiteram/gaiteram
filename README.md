@@ -17,32 +17,6 @@ before a single component gets written.
 
 ---
 
-## Real Work
-
-These are actual client projects, not demos.
-
-**CourtBook** - Pickleball court booking system
-for a client in Cebu. Online reservations, real-time
-availability, Xendit + QR Ph payments, admin revenue
-dashboard. Live and handling real bookings.
-
-**12 Thirty Associates** - Full company portfolio
-and client-facing website for an accounting firm.
-Six pages, CMS-ready, deployed and live.
-
-**Enterprise Platform** - Internal tooling platform
-for a company. HRIS, expense management, helpdesk,
-project tracking, company feed. Role-based access,
-real-time data, optimistic UI throughout.
-
-**E-commerce Platform** - Multi-role store with
-customer and admin flows, Stripe payments, cart,
-order tracking. Reduced API response from 1500ms
-to under 150ms through query optimization and
-targeted indexes.
-
----
-
 ## Stack
 
 **Frontend**
@@ -116,10 +90,3 @@ Two interactive demos - enterprise internal tooling
 and e-commerce store. Both fully functional with
 real auth, real data, and real payment flows.
 Not screenshots.
-
----
-
-<p align="left">
-  <img height="160" src="https://github-readme-stats.vercel.app/api?username=gaiteram&show_icons=true&theme=default&hide_border=true&count_private=true&include_all_commits=true" />
-  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=gaiteram&layout=compact&theme=default&hide_border=true&langs_count=8" />
-</p>
